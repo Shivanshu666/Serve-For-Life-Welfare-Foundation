@@ -7,14 +7,14 @@ import { useEffect, useRef, useState } from "react";
 // ---------- Data ----------
 const statsData = [
   {
-    number: "240",
+    number: "500",
     suffix: "+",
     primary: "Children",
     secondary: "Empowered",
     color: "#000000",
   },
   {
-    number: "03",
+    number: "05",
     suffix: "",
     primary: "Schools",
     secondary: "Reached",
