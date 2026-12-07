@@ -401,7 +401,7 @@ export default function OurStory() {
           {/* Additional image for vision */}
           <div className="mt-8">
             <Image
-              src="/images/About332.png"
+              src="/images/About332.webp"
               alt="Children playing together"
               width={1200}
               height={400}
